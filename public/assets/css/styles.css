@@ -663,6 +663,10 @@ body.modal-open { overflow: hidden; }
 .clinic h2 { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 0.35rem; }
 .clinic p { margin: 0 0 0.5rem; font-size: var(--t-sm); color: var(--muted); line-height: 1.45; }
 .clinic a { font-size: var(--t-sm); font-weight: 600; color: var(--sky-deep); }
+.clinic-parking { margin-top: 0.9rem; padding-top: 0.8rem; border-top: 1px solid var(--line); }
+.clinic-parking h3 { font-family: var(--font-display); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sky-deep); margin: 0 0 0.45rem; }
+.clinic-parking ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.3rem; }
+.clinic-parking li, .clinic-parking p { font-size: var(--t-xs); color: var(--muted); line-height: 1.45; margin: 0; }
 @media (min-width: 560px) { .clinics { grid-template-columns: 1fr 1fr; } }
 .footer-col li strong { color: #fff; display: block; margin-top: 0.5rem; }
 .footer-col li:first-child strong { margin-top: 0; }
